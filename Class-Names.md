@@ -17,6 +17,8 @@ Let’s list all class names we’re providing with the theme along with a super
 * `font-weight-bold`
 * `font-italic`
 
+## Padding/Margin/Spacing
+
 ## Buttons
 
 ## Forms
