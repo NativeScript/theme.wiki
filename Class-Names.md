@@ -19,6 +19,25 @@ Let’s list all class names we’re providing with the theme along with a super
 
 ## Padding/Margin/Spacing
 
+* `m-0` = `{margin:0}`
+* `m-t-0` = `{margin-top:0}`
+* `m-r-0` = `{margin-right:0}`
+* `m-b-0` = `{margin-bottom:0}`
+* `m-l-0` = `{margin-left:0}`
+* `m-x-0` = `{margin-right:0;margin-left:0}`
+* `m-y-0` = `{margin-top:0;margin-bottom:0}`
+
+The above pattern is identical for `padding` as well, for example
+
+* `p-0` = `{padding:0}`
+* etc.
+
+There are options ranging from: 0, 2, 5, 10, 15, 20, 25, 30.
+For example, these are applicable:
+
+* `m-r-15` = `{margin-right:15}`
+* `p-b-25` = `{padding-bottom:25}`
+
 ## Buttons
 
 ## Forms
