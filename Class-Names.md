@@ -10,7 +10,6 @@ Let’s list all class names we’re providing with the theme along with a super
 * `h6`
 * `body`
 * `footnote`
-
 * `text-lowercase`
 * `test-uppercase`
 * `text-capitalize`
