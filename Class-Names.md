@@ -17,7 +17,7 @@ Let’s list all class names we’re providing with the theme along with a super
 * `font-weight-bold`
 * `font-italic`
 
-## Padding/Margin/Spacing
+## Padding/Margin/Spacing/Dividers
 
 * `m-0` = `{margin:0}`
 * `m-t-0` = `{margin-top:0}`
@@ -37,6 +37,13 @@ For example, these are applicable:
 
 * `m-r-15` = `{margin-right:15}`
 * `p-b-25` = `{padding-bottom:25}`
+
+#### Dividers
+
+Both can be placed on an empty `StackLayout` for a light or dark colored 100% divider line with height of 1.
+
+* `hr-light`
+* `hr-dark`
 
 ## Buttons
 
