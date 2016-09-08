@@ -28,6 +28,8 @@ The install process downloads the necessary files from npm, and then moves the a
 
 ## Class Names
 
+Import from class names doc.
+
 ## Contributing
 
 The NativeScript core theme is open source and available on GitHub at <https://github.com/NativeScript/theme>. Issues and contributions are welcome!
