@@ -10,7 +10,7 @@ As of NativeScript version 2.3, all new NativeScript apps ship with a core theme
 
 ## Installing
 
-All new NativeScript apps ship with the NativeScript core theme installed, however, should you wish to install the theme in an older application, you can do so in two steps.
+All new NativeScript apps ship with the NativeScript core theme installed, however, should you wish to install the theme in an older application, or an app that has had the theme uninstalled, you can do so in two steps.
 
 First, install the theme from npm using the `npm install` command:
 
