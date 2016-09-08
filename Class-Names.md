@@ -1,5 +1,3 @@
-Let’s list all class names we’re providing with the theme along with a super brief description of what they do. Consider this a WIP, as eventually we’ll get this on the official documentation.
-
 ## Basics
 
 * `h1`
