@@ -161,16 +161,17 @@ Both can be placed on an empty `StackLayout` for a light or dark colored 100% di
 ```
 
 ## SideDrawer
-*`sidedrawer-center`
-*`sidedrawer-left`
+* `sidedrawer-center`
 
-*`sidedrawer-header`
-*`sidedrawer-header-image`
-*`sidedrawer-header-brand`
+* `sidedrawer-left`
 
-*`sidedrawer-list-item`
-*`sidedrawer-list-item-icon` 
-*`sidedrawer-list-item-text`
+* `sidedrawer-header`
+* `sidedrawer-header-image`
+* `sidedrawer-header-brand`
+
+* `sidedrawer-list-item`
+* `sidedrawer-list-item-icon` 
+* `sidedrawer-list-item-text`
 
 ```xml
 <StackLayout class="sidedrawer-left">
