@@ -26,6 +26,8 @@ The install process downloads the necessary files from npm, and then moves the a
 @import '~/css/core.dark.css';
 ```
 
+Importing the theme alone will not have any affect on your application. In order to use the theme, you’ll have to start applying the theme’s class names to UI elements in your app.
+
 ## Class Names
 
 See https://github.com/NativeScript/theme/wiki/Class-Names.
