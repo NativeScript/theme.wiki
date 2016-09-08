@@ -164,7 +164,7 @@ Both can be placed on an empty `StackLayout` for a light or dark colored 100% di
 ```xml
       <StackLayout class="sidedrawer-left">
         <StackLayout class="sidedrawer-header">
-            <Image src="~/sidedrawer/N.png" class="sidedrawer-header-image"/>
+            <Image src="~/sample.png" class="sidedrawer-header-image"/>
             <Label text="NativeScript Theme Project" textWrap="true" class="sidedrawer-header-brand" />
         </StackLayout>
         <StackLayout class="sidedrawer-content">
