@@ -34,9 +34,12 @@ A number of utility class names are available for changing the display of text y
 <Label class="footnote" text="The image above is the NativeScript logo"></Label>
 ```
 
-* `text-lowercase`
-* `test-uppercase`
-* `text-capitalize`
+* `text-lowercase`: A class name to lowercase all characters in the text of a given UI element. For instance, `<Label class="text-lowercase" text="HI">` will display as “hi”.
+* `text-uppercase`: A class name to uppercase all characters in the text of a given UI element. For instance, `<Label class="text-lowercase" text="hi">` will display as “HI”.
+* `text-capitalize`: A class name to uppercase the first letter in the text of a given UI element. For instance, `<Label class="text-lowercase" text="hi">` will display as “Hi”.
+
+### Font
+
 * `font-weight-normal`
 * `font-weight-bold`
 * `font-italic`
