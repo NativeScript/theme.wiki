@@ -18,7 +18,7 @@ First, install the theme from npm using the `npm install` command:
 npm install nativescript-theme-core --save
 ```
 
-Next, add one of the following lines to your app’s `app.css` file:
+The install process downloads the necessary files from npm, then moves the appropriate CSS files from your project’s `node_modules` folder to your project’s `app` folder, so that the CSS files can be imported in your application code. To do that import, add one of the following lines to your app’s `app.css` file, depending on which color scheme you prefer:
 
 ``` CSS
 /* Include this line for the light color scheme */
