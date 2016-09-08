@@ -18,12 +18,17 @@ Here are a few examples for how you could use these class names.
 <Label class="h6">This is a small heading</Label>
 ```
 
-### Stuffz
+### Text
 
-yada, yada, yada
+A number of utility class names are available for changing the display of text you use in your applications. Here’s what they do.
 
-* `body`
-* `footnote`
+* `body`: A class name for long-form content in your apps, such as paragraph text.
+
+``` XML
+<Label class="body" text="I’m a longer sentence with instructions on how you use a particular feature"></Label>
+```
+
+* `footnote`: A class name for  
 * `text-lowercase`
 * `test-uppercase`
 * `text-capitalize`
