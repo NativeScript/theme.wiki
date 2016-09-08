@@ -40,7 +40,7 @@ A number of utility class names are available for changing the display of text y
 
 ### Font
 
-The NativeScript core theme does not change the base font family you’ll use to develop your apps, however, the theme does provide a series of font-related class names.
+The NativeScript core theme does not change the base font family you use to develop your apps, however, the theme does provide a series of font-related class names.
 
 * `font-weight-normal`: A class name to display a font in its normal `font-weight`.
 
