@@ -40,9 +40,25 @@ A number of utility class names are available for changing the display of text y
 
 ### Font
 
-* `font-weight-normal`
-* `font-weight-bold`
-* `font-italic`
+The NativeScript core theme does not change the base font family you’ll use to develop your apps, however, the theme does provide a series of font-related class names.
+
+* `font-weight-normal`: A class name to display a font in its normal `font-weight`.
+
+``` XML
+<Label class="font-weight-normal" text="This text will NOT appear bold"></Label>
+```
+
+* `font-weight-bold`: A class name to display a font in its bold `font-weight`.
+
+``` XML
+<Label class="font-weight-bold" text="This text will appear bold"></Label>
+```
+
+* `font-italic`: A class name to display a font in italic text.
+
+``` XML
+<Label class="font-weight-bold" text="This text will appear italicized"></Label>
+```
 
 ## Padding/Margin/Spacing/Dividers
 
