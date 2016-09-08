@@ -161,7 +161,19 @@ Both can be placed on an empty `StackLayout` for a light or dark colored 100% di
 ```
 
 ## SideDrawer
-
+```xml
+      <StackLayout class="sidedrawer-left">
+        <StackLayout class="sidedrawer-header">
+            <Image src="~/sidedrawer/N.png" class="sidedrawer-header-image"/>
+            <Label text="NativeScript Theme Project" textWrap="true" class="sidedrawer-header-brand" />
+        </StackLayout>
+        <StackLayout class="sidedrawer-content">
+          <GridLayout class="sidedrawer-list-item" tap="{{ viewHome }}" rows="auto" columns="auto,*">
+            <Label text="{{'fa-home' | fonticon }}" class="fa sidedrawer-list-item-icon" row="0" col="0" />
+            <Label text="Home" class="sidedrawer-list-item-text" row="0" col="1" />
+          </GridLayout>
+      </StackLayout>
+```
 ## Tabs
 * `tab-view`
 ``` xml
