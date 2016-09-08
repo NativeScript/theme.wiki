@@ -28,7 +28,7 @@ The install process downloads the necessary files from npm, and then moves the a
 
 ## Class Names
 
-Import from class names doc.
+See https://github.com/NativeScript/theme/wiki/Class-Names.
 
 ## Contributing
 
