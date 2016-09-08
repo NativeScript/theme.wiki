@@ -28,7 +28,12 @@ A number of utility class names are available for changing the display of text y
 <Label class="body" text="I’m a longer sentence with instructions on how you use a particular feature"></Label>
 ```
 
-* `footnote`: A class name for  
+* `footnote`: A class name that decreases the text size of a given UI element. Useful for footnotes the describe images or other features in your apps.
+
+``` XML
+<Label class="footnote" text="The image above is the NativeScript logo"></Label>
+```
+
 * `text-lowercase`
 * `test-uppercase`
 * `text-capitalize`
