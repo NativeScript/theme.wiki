@@ -4,17 +4,21 @@ The NativeScript core theme contains a wide variety of CSS class names you can u
 
 The following heading class names can be used to create headings, much like you would use `<h1>` or `<h2>` elements on the web.
 
-``` XML
-<Label class="h1">This is a big heading</Label>
-<Label class="h6">This is a small heading</Label>
-```
-
 * `h1`
 * `h2`
 * `h3`
 * `h4`
 * `h5`
 * `h6`
+
+Here are a few examples for how you could use these class names.
+
+``` XML
+<Label class="h1">This is a big heading</Label>
+<Label class="h6">This is a small heading</Label>
+```
+
+### Stuffz
 
 yada, yada, yada
 
