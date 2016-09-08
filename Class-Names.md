@@ -1,6 +1,6 @@
 The NativeScript core theme contains a wide variety of CSS class names you can use to quickly style your applications. Here’s a complete list of the class names and what they do.
 
-### Basics
+### Headings
 
 The following heading class names can be used to create headings, much like you would use `<h1>` or `<h2>` elements on the web.
 
