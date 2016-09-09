@@ -187,7 +187,3 @@ Both can be placed on an empty `StackLayout` for a light or dark colored 100% di
 ``` xml
 <TabView class="tab-view">
 ```
-
-## Themes
-
-Document the "light" and "dark" themes and how to switch between them.
