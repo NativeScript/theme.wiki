@@ -34,6 +34,9 @@ A number of utility class names are available for changing the display of text y
 <Label class="footnote" text="The image above is the NativeScript logo"></Label>
 ```
 
+* `text-left`: A class name to simply apply `text-align: left` to any UI element.
+* `text-right`: A class name to simply apply `text-align: right` to any UI element.
+* `text-center`: A class name to simply apply `text-align: center` to any UI element.
 * `text-lowercase`: A class name to lowercase all characters in the text of a given UI element. For instance, `<Label class="text-lowercase" text="HI">` will display as “hi”.
 * `text-uppercase`: A class name to uppercase all characters in the text of a given UI element. For instance, `<Label class="text-lowercase" text="hi">` will display as “HI”.
 * `text-capitalize`: A class name to uppercase the first letter in the text of a given UI element. For instance, `<Label class="text-lowercase" text="hi">` will display as “Hi”.
