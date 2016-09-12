@@ -146,9 +146,15 @@ Both can be placed on an empty `StackLayout` for a light or dark colored 100% di
 ## Searchbars
 
 ## Slides
-
+* `slider`
+```xml
+<Slider minValue="1" maxValue="100" value="50" class="slider" />
+```
 ## Switches
-
+* `switch`
+```xml
+<Switch checked="true" class="switch"/>
+```
 ## Progress & Activity
 * `progress`
 * `activity-indicator`
