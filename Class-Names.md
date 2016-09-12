@@ -125,7 +125,7 @@ The NativeScript core theme provides a set of utility class names that can be ap
 * `bg-primary`: A class name that applies the theme’s primary background color.
 * `bg-danger`: A class name that applies the theme’s danger color.
 
-```
+``` XML
 <StackLayout class="bg-primary">
   <Label text="???"></Label>
 </StackLayout>
