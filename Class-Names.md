@@ -96,28 +96,58 @@ A divider is a common way to separate areas of your user interface. The NativeSc
 <StackLayout class="hr-dark"></StackLayout>
 ```
 
-#### Utilities
-* `pull-left`
-* `pull-right`
-* `text-primary`
-* `text-muted`
-* `text-danger`
-* `bg-primary`
-* `bg-danger`
+### Utilities
+
+The NativeScript core theme provides a set of utility class names that can be applied to UI components in your application.
+
+* `pull-left`: A class name to pull text to the left-hand side of its container.
+* `pull-right`: A class name to pull text to the right-hand side of its container.
+
+``` XML
+<StackLayout>
+  <Label class="pull-left" text="This text should appear on the left-hand side of the screen"></Label>
+</StackLayout>
+<StackLayout>
+  <Label class="pull-left" text="This text should appear on the left-hand side of the screen"></Label>
+</StackLayout>
+```
+
+* `text-primary`: ???
+* `text-muted`: A class name that makes text appear subdued, such as captions or informational messages.
+* `text-danger`: A class name that makes text stand out, for components such as errors.
+
+``` XML
+<Label class="text-primary" text="???"></Label>
+<Label class="text-muted" text="This is a caption that the user can read, but it doesn’t need to stand out"></Label>
+<Label class="text-danger" text="This is an error message the user needs to notice"></Label>
+```
+
+* `bg-primary`: A class name that applies the theme’s primary background color.
+* `bg-danger`: A class name that applies the theme’s danger color.
+
+```
+<StackLayout class="bg-primary">
+  <Label text="???"></Label>
+</StackLayout>
+<StackLayout class="bg-danger">
+  <Label text="A critical error has occurred!"></Label>
+</StackLayout>
+```
+
 * `img-rounded`
 * `img-circle`
 * `img-thumbnail`
 
-## Buttons
+### Buttons
+
 * `btn`
 * `btn-primary`
 * `btn-outline`
 * `btn-rounded-sm`
 * `btn-rounded-lg`
 
-## Forms
+### Listview
 
-## Listview
 * `list-group`
 * `list-group-item`
 * `list-group-item.active`
@@ -146,19 +176,21 @@ A divider is a common way to separate areas of your user interface. The NativeSc
   </ListView>
 ```
 
-## Searchbars
+### Sliders
 
-## Slides
 * `slider`
 ```xml
 <Slider minValue="1" maxValue="100" value="50" class="slider" />
 ```
-## Switches
+
+### Switches
 * `switch`
 ```xml
 <Switch checked="true" class="switch"/>
 ```
-## Progress & Activity
+
+### Progress & Activity
+
 * `progress`
 * `activity-indicator`
 ``` xml
@@ -166,13 +198,8 @@ A divider is a common way to separate areas of your user interface. The NativeSc
 <ActivityIndicator class="activity-indicator" />
 ```
 
-## SegmentedBar
-* `segmented-bar`
-``` xml
-<SegmentedBar class="segmented-bar">
-```
+### SideDrawer
 
-## SideDrawer
 * `sidedrawer-center`
 * `sidedrawer-left`
 * `sidedrawer-header`
@@ -194,7 +221,8 @@ A divider is a common way to separate areas of your user interface. The NativeSc
   </GridLayout>
 </StackLayout>
 ```
-## Tabs
+
+### Tabs
 * `tab-view`
 ``` xml
 <TabView class="tab-view">
