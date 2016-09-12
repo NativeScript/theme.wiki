@@ -65,25 +65,20 @@ The NativeScript core theme does not change the base font family you use to deve
 
 ## Padding/Margin/Spacing/Dividers
 
-* `m-0` = `{margin:0}`
-* `m-t-0` = `{margin-top:0}`
-* `m-r-0` = `{margin-right:0}`
-* `m-b-0` = `{margin-bottom:0}`
-* `m-l-0` = `{margin-left:0}`
-* `m-x-0` = `{margin-right:0;margin-left:0}`
-* `m-x-auto` = `{horizontal-align: center}`
-* `m-y-0` = `{margin-top:0;margin-bottom:0}`
+A number of class names are available to control the spacing of UI components within your application. The first set of class names allow you to quickly add margin or padding to a given UI component.
 
-The above pattern is identical for `padding` as well, for example
+The class names follow a convention of `margin/padding`-`top/bottom/left/right`-`amount`. So for example `<Button class="m-t-2">` renders a button with a `margin-top` of `2`, and `<Button class="p-b-5">` renders a button with a `padding-bottom` of `5`. Below is a full list of the class names available, along with the rules that they output.
 
-* `p-0` = `{padding:0}`
-* etc.
+Note that for each of these rules the “m” can be swapped with a “p” to apply padding, and that these rules are available for the values of 0, 2, 5, 10, 15, 20, 25, 30; therefore, `m-r-0` and `m-r-2` are valid class names, but `m-r-8` is not.
 
-There are options ranging from: 0, 2, 5, 10, 15, 20, 25, 30.
-For example, these are applicable:
-
-* `m-r-15` = `{margin-right:15}`
-* `p-b-25` = `{padding-bottom:25}`
+* `m-0` = `{ margin:0 }`
+* `m-t-0` = `{ margin-top:0 }`
+* `m-r-0` = `{ margin-right:0 }`
+* `m-b-0` = `{ margin-bottom:0 }`
+* `m-l-0` = `{ margin-left:0 }`
+* `m-x-0` = `{ margin-right:0; margin-left:0 }`
+* `m-x-auto` = `{ horizontal-align: center }`
+* `m-y-0` = `{ margin-top:0; margin-bottom:0 }`
 
 #### Dividers
 
