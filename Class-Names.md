@@ -134,10 +134,6 @@ The NativeScript core theme provides a set of utility class names that can be ap
 </StackLayout>
 ```
 
-* `img-rounded`
-* `img-circle`
-* `img-thumbnail`
-
 ### Buttons
 
 * `btn`
@@ -145,6 +141,12 @@ The NativeScript core theme provides a set of utility class names that can be ap
 * `btn-outline`
 * `btn-rounded-sm`
 * `btn-rounded-lg`
+
+### Images
+
+* `img-rounded`
+* `img-circle`
+* `img-thumbnail`
 
 ### Listview
 
