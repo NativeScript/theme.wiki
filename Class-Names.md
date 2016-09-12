@@ -82,11 +82,23 @@ Note that for each of these rules the “m” can be swapped with a “p” to a
 
 ### Dividers
 
+A divider is a common way to separate areas of your user interface. The NativeScript provides two class names that can be applied to empty `<StackLayout>` elements to create a simple divider with a height of `1.
+
+* `h
+
 Both can be placed on an empty `StackLayout` for a light or dark colored 100% divider line with height of 1.
 
-* `hr-light`
-* `hr-dark`
+* `hr-light`: Creates a light colored divider.
 
+``` XML
+<StackLayout class="hr-light"></StackLayout>
+```
+
+* `hr-dark`: Creates a dark colored divider.
+
+``` XML
+<StackLayout class="hr-dark"></StackLayout>
+```
 
 #### Utilities
 * `pull-left`
