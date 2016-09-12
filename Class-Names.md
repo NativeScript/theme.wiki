@@ -176,19 +176,6 @@ The NativeScript core theme provides a set of utility class names that can be ap
   </ListView>
 ```
 
-### Sliders
-
-* `slider`
-```xml
-<Slider minValue="1" maxValue="100" value="50" class="slider" />
-```
-
-### Switches
-* `switch`
-```xml
-<Switch checked="true" class="switch"/>
-```
-
 ### Progress & Activity
 
 * `progress`
@@ -222,7 +209,22 @@ The NativeScript core theme provides a set of utility class names that can be ap
 </StackLayout>
 ```
 
+### Sliders
+
+* `slider`
+```xml
+<Slider minValue="1" maxValue="100" value="50" class="slider" />
+```
+
+### Switches
+
+* `switch`
+```xml
+<Switch checked="true" class="switch"/>
+```
+
 ### Tabs
+
 * `tab-view`
 ``` xml
 <TabView class="tab-view">
