@@ -63,7 +63,7 @@ The NativeScript core theme does not change the base font family you use to deve
 <Label class="font-weight-bold" text="This text will appear italicized"></Label>
 ```
 
-## Padding/Margin/Spacing/Dividers
+### Padding and Margin
 
 A number of class names are available to control the spacing of UI components within your application. The first set of class names allow you to quickly add margin or padding to a given UI component.
 
@@ -80,7 +80,7 @@ Note that for each of these rules the “m” can be swapped with a “p” to a
 * `m-x-auto` = `{ horizontal-align: center }`
 * `m-y-0` = `{ margin-top:0; margin-bottom:0 }`
 
-#### Dividers
+### Dividers
 
 Both can be placed on an empty `StackLayout` for a light or dark colored 100% divider line with height of 1.
 
