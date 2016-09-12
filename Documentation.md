@@ -4,7 +4,7 @@ NativeScript’s [styling infrastructure](https://docs.nativescript.org/ui/styli
 
 As of NativeScript version 2.3, all new NativeScript apps ship with a core theme preinstalled. The theme includes two color schemes, light and dark, as well as a series of convenience class names to help you build elegant user interfaces quickly.
 
-The theme is under active development. If you discover any issues please report them at <https://github.com/nativescript/theme>.
+The theme is under active development. If you discover any issues please report them at <https://github.com/nativescript/theme/issues>.
 
 * [Installing](#installing)
 * [Class Names](#class-names)
