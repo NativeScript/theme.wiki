@@ -146,6 +146,49 @@ Convey meaning through color with a handful of emphasis utility classes. These m
 * `btn-rounded-sm`
 * `btn-rounded-lg`
 
+### Forms/TextField
+
+* `form`
+* `input-field`
+* `input`
+* `input-border`
+* `input-rounded`
+``` xml
+<StackLayout class="demo-full form">
+  <StackLayout class="input-field">
+    <TextField id="textField" hint="Input text" class="input" returnKeyType="{{keyType}}" returnPress="{{returnPress}}" />
+    <StackLayout class="hr-light"></StackLayout>
+  </StackLayout>
+</StackLayout>
+```
+``` xml
+<StackLayout class="demo-full form">
+  <StackLayout class="input-field">
+    <Label text="Label" class="label font-weight-bold m-b-5" />
+    <TextField hint="Input text for a single line field" class="input" />
+    <StackLayout class="hr-light"></StackLayout>
+  </StackLayout>
+</StackLayout>
+```
+``` xml
+<StackLayout class="demo-full form">
+  <GridLayout class="input-field input-sides" rows="auto, auto" columns="*,*">
+    <Label text="Label" class="label font-weight-bold" row="0" col="0" />
+    <TextField hint="Input text" class="input right" row="0" col="1" />
+    <StackLayout class="hr-light" row="1" colSpan="2"></StackLayout>
+  </GridLayout>
+</StackLayout>
+```
+``` xml
+<TextField hint="Input border" class="input input-border m-b-10" />
+
+<TextField hint="Input rounded" class="input input-rounded m-b-10" />
+
+<TextField hint="Input border Disabled" class="input input-rounded m-b-10" isEnabled="false" />
+
+<TextField hint="Input rounded Disabled" class="input input-rounded m-b-10" isEnabled="false" />
+```
+
 ### Images
 
 * `img-rounded`
