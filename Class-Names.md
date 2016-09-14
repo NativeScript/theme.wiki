@@ -156,7 +156,7 @@ Convey meaning through color with a handful of emphasis utility classes. These m
 ``` xml
 <StackLayout class="demo-full form">
   <StackLayout class="input-field">
-    <TextField id="textField" hint="Input text" class="input" returnKeyType="{{keyType}}" returnPress="{{returnPress}}" />
+    <TextField id="textField" hint="Input text" class="input" />
     <StackLayout class="hr-light"></StackLayout>
   </StackLayout>
 </StackLayout>
@@ -180,13 +180,11 @@ Convey meaning through color with a handful of emphasis utility classes. These m
 </StackLayout>
 ```
 ``` xml
-<TextField hint="Input border" class="input input-border m-b-10" />
+<TextField hint="Input border" class="input input-border" />
+<TextField hint="Input border Disabled" class="input input-border" isEnabled="false" />
 
-<TextField hint="Input rounded" class="input input-rounded m-b-10" />
-
-<TextField hint="Input border Disabled" class="input input-rounded m-b-10" isEnabled="false" />
-
-<TextField hint="Input rounded Disabled" class="input input-rounded m-b-10" isEnabled="false" />
+<TextField hint="Input rounded" class="input input-rounded" />
+<TextField hint="Input rounded Disabled" class="input input-rounded" isEnabled="false" />
 ```
 
 ### Images
