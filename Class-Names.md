@@ -112,12 +112,16 @@ The NativeScript core theme provides a set of utility class names that can be ap
 </StackLayout>
 ```
 
-* `text-primary`: ???
+#### Contextual Colors
+
+Convey meaning through color with a handful of emphasis utility classes. These may also be applied to a `Label` you may want to put a `tap` action on to display like a link.
+
+* `text-primary`: A class name that makes text appear active or clickable.
 * `text-muted`: A class name that makes text appear subdued, such as captions or informational messages.
 * `text-danger`: A class name that makes text stand out, for components such as errors.
 
 ``` XML
-<Label class="text-primary" text="???"></Label>
+<Label class="text-primary" text="https://nativescript.org" tap="{{ openUrl }}"></Label>
 <Label class="text-muted" text="This is a caption that the user can read, but it doesn’t need to stand out"></Label>
 <Label class="text-danger" text="This is an error message the user needs to notice"></Label>
 ```
@@ -127,7 +131,7 @@ The NativeScript core theme provides a set of utility class names that can be ap
 
 ``` XML
 <StackLayout class="bg-primary">
-  <Label text="???"></Label>
+  <Label text="I want to draw your attention here."></Label>
 </StackLayout>
 <StackLayout class="bg-danger">
   <Label text="A critical error has occurred!"></Label>
